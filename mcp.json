@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "neojad-pause": { "type": "http", "url": "https://neojad.fr/wp-json/neojad/v1/pause-mcp" }
+  }
+}
