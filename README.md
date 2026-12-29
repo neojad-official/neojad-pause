@@ -1,6 +1,8 @@
 <p align="center"><img src="https://neojad.fr/wp-content/uploads/2026/09/LOGO-NEOJAD-TOUCHE-VFINALE-300x300.png" width="160" alt="NeoJad Pause lotus"></p>
 
 # NeoJad Pause — remote MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-neojad-official-neojad-pause-0bce63bc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-neojad-official-neojad-pause-0bce63bc)
+
 
 **Guided 3-minute wellbeing pauses (calm, sleep, energy, breathing, focus) for AI assistants, in English, French and Spanish.**
 
