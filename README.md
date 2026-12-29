@@ -94,4 +94,4 @@ Solo bienestar general: no es un dispositivo médico ni un servicio de salud mé
 
 ---
 
-© 2026 NEOJAD FRA. NeoJad, NEOJAD TOUCH and the lotus logo are names and logo of NEOJAD FRA. All rights reserved.
+© 2026 NEOJAD FRA. The text of this README and `mcp.json` are released under the MIT License (see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md)). The names NEOJAD, NEOJAD TOUCH, NEOJAD PAUSE and the lotus logo are not licensed; all rights reserved.
